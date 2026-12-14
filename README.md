@@ -9,8 +9,9 @@ I like problems where the answer depends on a trade-off and not just a score. Mo
 **Selected work**
 
 - [Telco Customer Churn](https://github.com/mostafa-m-m-ramadan/telco-customer-churn): decision trees written from scratch (Gini and Entropy) against logistic regression on 7,043 telecom customers, with 5-fold cross-validation and a cost matrix. The model with the best accuracy misses 47% of the customers who leave, which is the point of the repo.
+- [Operations Research solver](https://github.com/mostafa-m-m-ramadan/operations-research-solver): a Python/Tkinter app that solves transportation problems (North-West Corner, Least Cost, MODI) and assignment problems (Hungarian method), with every iteration shown as its own table and the algorithms tested against hand-solved problems and a brute force search.
 
-**Also built in coursework:** a Python/Tkinter operations research solver (North-West Corner, Least Cost and MODI for transportation problems, Hungarian method for assignment problems, every iteration shown as its own table), a gym management system in PHP with an MVC structure over MySQL, and an SDN lab on AI-based intrusion prevention.
+**Also built in coursework:** a gym management system in PHP with an MVC structure over MySQL, and an SDN lab on AI-based intrusion prevention.
 
 **Certification:** Huawei HCIA-Security.
 
